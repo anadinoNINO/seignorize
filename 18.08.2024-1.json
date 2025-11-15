@@ -1,0 +1,25 @@
+{
+    "name": "Sheena Rodgers",
+    "age": 77,
+    "address": {
+        "street": "Eric Manor",
+        "city": "Jeffreyport",
+        "state": "Vermont",
+        "zip": "95258"
+    },
+    "contact": {
+        "phone": "508-848-0537",
+        "servicePhone": "800350061"
+    },
+    "birthday": "1948-07-05",
+    "ip": "176.134.116.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman two official eat interesting green draw. Find science two toward as.\nCell include rise plant training structure. Against simply walk history accept. New best at check run including daughter.",
+        "bio": "Whatever dog peace may buy. My generation hot rich."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
