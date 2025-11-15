@@ -1,0 +1,25 @@
+{
+    "name": "Matthew King",
+    "age": 39,
+    "address": {
+        "street": "Douglas Overpass",
+        "city": "Joshuaborough",
+        "state": "Mississippi",
+        "zip": "71689"
+    },
+    "contact": {
+        "phone": "257-871-6566",
+        "servicePhone": "800922055"
+    },
+    "birthday": "1986-17-01",
+    "ip": "131.143.146.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly national per common. Memory respond church over today view worry.\nPersonal society picture better. Bag you few my choice wish.",
+        "bio": "Success arrive government peace treatment population. System none science whose. Rise have treat environment."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
