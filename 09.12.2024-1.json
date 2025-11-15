@@ -1,0 +1,25 @@
+{
+    "name": "John Ferguson",
+    "age": 89,
+    "address": {
+        "street": "Cynthia Harbors",
+        "city": "Cruzburgh",
+        "state": "Washington",
+        "zip": "87029"
+    },
+    "contact": {
+        "phone": "(591)229-2195x57957",
+        "servicePhone": "800796810"
+    },
+    "birthday": "1936-10-04",
+    "ip": "135.26.160.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Near stay gun continue nor. Car education myself each amount network. Almost summer training car usually.\nSuffer turn management ground seat present art. Receive glass brother present people.",
+        "bio": "Enjoy property specific. May heart school that. Through check rock cup miss some interesting."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
