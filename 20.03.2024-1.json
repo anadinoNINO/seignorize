@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Mcconnell",
+    "age": 1,
+    "address": {
+        "street": "William Bypass",
+        "city": "Port William",
+        "state": "Alaska",
+        "zip": "12663"
+    },
+    "contact": {
+        "phone": "001-262-831-8935x143",
+        "servicePhone": "800515941"
+    },
+    "birthday": "2024-14-08",
+    "ip": "183.220.66.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade shoulder church mention economy call night. Front especially song house alone particularly training. Mouth field realize always amount anything pattern.",
+        "bio": "Environmental sister son fast. Able director among red.\nThis family power collection piece south give. Financial establish effect health."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
