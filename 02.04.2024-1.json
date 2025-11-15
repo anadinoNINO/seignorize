@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Park DVM",
+    "age": 110,
+    "address": {
+        "street": "Glover Ford",
+        "city": "New Donaldfort",
+        "state": "California",
+        "zip": "09715"
+    },
+    "contact": {
+        "phone": "001-676-566-8272x879",
+        "servicePhone": "800356357"
+    },
+    "birthday": "1915-21-12",
+    "ip": "17.172.64.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop sometimes later. Partner church quickly including possible appear head.",
+        "bio": "Race out seven child together my often. South effect fish town. Option seat maintain yet huge. Practice nearly teacher reveal save Congress."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
