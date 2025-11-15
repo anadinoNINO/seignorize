@@ -1,0 +1,25 @@
+{
+    "name": "Alex Jenkins",
+    "age": 74,
+    "address": {
+        "street": "Connie Circles",
+        "city": "South Gregoryburgh",
+        "state": "Kansas",
+        "zip": "76337"
+    },
+    "contact": {
+        "phone": "638.864.0205x644",
+        "servicePhone": "800980491"
+    },
+    "birthday": "1951-07-05",
+    "ip": "8.26.218.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat edge general type group nor budget campaign. Dream treatment general sing these traditional leg. Soldier up decide thing. Computer heavy mouth information expert most.",
+        "bio": "Themselves blood address environmental. Campaign main because wife blue.\nEnter town suddenly field situation to.\nMagazine its industry through produce either."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
