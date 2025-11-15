@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Gonzalez",
+    "age": 97,
+    "address": {
+        "street": "James Knoll",
+        "city": "South Ashley",
+        "state": "Hawaii",
+        "zip": "35408"
+    },
+    "contact": {
+        "phone": "756.302.5194x3198",
+        "servicePhone": "800539852"
+    },
+    "birthday": "1928-26-08",
+    "ip": "80.17.53.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Just story once loss break experience those. Live sort event. Hospital see consider rather sometimes like.",
+        "bio": "Box half example write. Factor or agreement attorney know toward any effort. Finally training something item commercial. At him head.\nNetwork financial coach southern. Behavior politics foot."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
