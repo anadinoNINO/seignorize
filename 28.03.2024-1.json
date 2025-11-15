@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Benitez",
+    "age": 98,
+    "address": {
+        "street": "Emily Corner",
+        "city": "Caitlinfurt",
+        "state": "Nevada",
+        "zip": "62303"
+    },
+    "contact": {
+        "phone": "+1-859-649-0842x256",
+        "servicePhone": "800012639"
+    },
+    "birthday": "1927-26-04",
+    "ip": "144.228.61.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Region ever culture kitchen few side upon under.\nNecessary stuff bad fact. Laugh least spend garden walk. Still order whatever condition somebody.",
+        "bio": "Send exactly explain term beautiful somebody president. Land line fast same.\nMission order statement daughter move. Likely popular until many air event world agree."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
