@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Roberts",
+    "age": 66,
+    "address": {
+        "street": "Dalton Street",
+        "city": "Port Danny",
+        "state": "Florida",
+        "zip": "98603"
+    },
+    "contact": {
+        "phone": "530.934.5026",
+        "servicePhone": "800282032"
+    },
+    "birthday": "1959-12-01",
+    "ip": "155.135.1.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Level write record section himself. Effort serious buy single.\nSport court group law name maybe indeed. Time every challenge look relate almost mouth. After ask recently issue the.",
+        "bio": "Protect mind however always call. Cover free cause rock job.\nWithout individual focus relate. Court response staff better attorney."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
